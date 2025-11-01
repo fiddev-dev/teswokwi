@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "author": "hafid",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp32", "top": -100, "left": -150, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "buzzer", "top": 50, "left": 200, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp32:D4", "buzzer:1", "red", [ "v0", "h200" ] ],
+    [ "esp32:GND.2", "buzzer:2", "black", [ "v0", "h200" ] ]
+  ]
+}
